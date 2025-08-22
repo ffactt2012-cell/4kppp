@@ -1,0 +1,61 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: "https://4kpop.com"
+
+collections:
+  - name: "home"
+    label: "Home Page"
+    format: "json"
+    files:
+      - file: "content/home.json"
+        name: "home"
+        label: "Home Copy"
+        fields:
+          - {label: "Hero Title", name: "hero_title", widget: "string"}
+          - {label: "Hero Subtitle", name: "hero_subtitle", widget: "string"}
+          - label: "Strip Messages"
+            name: "strip"
+            widget: "list"
+            field: {label: "Message", name: "msg", widget: "string"}
+          - label: "Categories"
+            name: "categories"
+            widget: "object"
+            fields:
+              - {label: "Albums Title", name: "albums_title", widget: "string"}
+              - {label: "Albums Desc", name: "albums_desc", widget: "string"}
+              - {label: "Merch Title", name: "merch_title", widget: "string"}
+              - {label: "Merch Desc", name: "merch_desc", widget: "string"}
+              - {label: "Characters Title", name: "characters_title", widget: "string"}
+              - {label: "Characters Desc", name: "characters_desc", widget: "string"}
+              - {label: "Limited Title", name: "limited_title", widget: "string"}
+              - {label: "Limited Desc", name: "limited_desc", widget: "string"}
+          - label: "Hot Releases Section Title"
+            name: "hot_title"
+            widget: "string"
+
+  - name: "pages"
+    label: "Pages"
+    files:
+      - file: "content/pages.json"
+        name: "pages"
+        label: "Page Titles"
+        format: "json"
+        fields:
+          - {label: "Albums Title", name: "albums_title", widget: "string"}
+          - {label: "Albums Lead", name: "albums_lead", widget: "string"}
+          - {label: "Merch Title", name: "merch_title", widget: "string"}
+          - {label: "Merch Lead", name: "merch_lead", widget: "string"}
+          - {label: "Characters Title", name: "characters_title", widget: "string"}
+          - {label: "Characters Lead", name: "characters_lead", widget: "string"}
+          - {label: "Limited Title", name: "limited_title", widget: "string"}
+          - {label: "Limited Lead", name: "limited_lead", widget: "string"}
+          - {label: "About Title", name: "about_title", widget: "string"}
+          - {label: "About Body", name: "about_body", widget: "text"}
+          - {label: "Contact Title", name: "contact_title", widget: "string"}
+          - {label: "FAQ Title", name: "faq_title", widget: "string"}
+          - {label: "Policies Title", name: "policies_title", widget: "string"}

@@ -1,0 +1,26 @@
+{
+  "hero_title": "BLACKPINK Vibe • K-POP Concert Mood",
+  "hero_subtitle": "Albums • Lightsticks • Collectibles • Characters",
+  "strip": [
+    {
+      "msg": "✨ Free worldwide shipping over $100"
+    },
+    {
+      "msg": "💳 Secure checkout"
+    },
+    {
+      "msg": "🔄 14-day returns"
+    }
+  ],
+  "categories": {
+    "albums_title": "Albums",
+    "albums_desc": "Latest comebacks & restocks",
+    "merch_title": "Merch",
+    "merch_desc": "Tees, hoodies, posters & more",
+    "characters_title": "Characters",
+    "characters_desc": "Figures, plush, keyrings",
+    "limited_title": "Limited Edition",
+    "limited_desc": "Time-limited drops"
+  },
+  "hot_title": "Hot Releases"
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shipping & Returns | 4KPOP</title>
+  <meta name="description" content="Discover Official K-POP goods: albums, lightsticks, collectibles, and more at 4KPOP.">
+  <meta property="og:title" content="Shipping & Returns | 4KPOP">
+  <meta property="og:description" content="Discover Official K-POP goods: albums, lightsticks, collectibles, and more at 4KPOP.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://4kpop.com/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+<div class="noise"></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/"><span>4</span>KPOP</a>
+    <nav class="nav">
+      <a href="/albums.html">Albums</a>
+      <a href="/merch.html">Merch</a>
+      <a href="/characters.html">Characters</a>
+      <a href="/limited.html" class="badge">Limited</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-btn" aria-label="Search" onclick="openSearch()">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12L6 6Zm0 0L5 3H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="21" r="1.8" fill="currentColor"/><circle cx="18" cy="21" r="1.8" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="container page">
+  <h1>Shipping & Returns</h1>
+  <p>Standard delivery 5–10 business days. Returns accepted within 14 days in original packaging.</p>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo logo-footer" href="/"><span>4</span>KPOP</a>
+      <p>Official K‑POP merch & albums. Worldwide shipping.</p>
+      <p class="muted">© 2025 4KPOP</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="/albums.html">Albums</a></li>
+        <li><a href="/merch.html">Merch</a></li>
+        <li><a href="/characters.html">Characters</a></li>
+        <li><a href="/limited.html">Limited Edition</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul>
+        <li><a href="/faq.html">FAQ</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/policies.html">Shipping & Returns</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <form class="newsletter" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+        <input type="email" placeholder="Email address" required>
+        <button>Join</button>
+      </form>
+      <div class="socials">
+        <a aria-label="Instagram" href="#"><span>IG</span></a>
+        <a aria-label="TikTok" href="#"><span>TT</span></a>
+        <a aria-label="X" href="#"><span>X</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="search-modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <button class="close" onclick="closeSearch()" aria-label="Close">✕</button>
+    <h3>Search 4KPOP</h3>
+    <input type="search" placeholder="Albums, lightsticks, photocard..." autofocus>
+    <p class="muted">Demo only.</p>
+  </div>
+</div>
+</body>
+</html>
